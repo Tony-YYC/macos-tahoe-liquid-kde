@@ -2009,5 +2009,6 @@
   "No Results": "Sin resultados",
   "Sections": "Secciones",
   "Show Siri AI in the menu bar.": "Mostrar Siri AI en la barra de menús.",
-  "Siri AI": "Siri AI"
+  "Siri AI": "Siri AI",
+  "In Plasma, run ~/.local/bin/mac-tahoe-oled-care restore, then retry": "En Plasma, ejecute ~/.local/bin/mac-tahoe-oled-care restore y vuelva a intentarlo"
 }
