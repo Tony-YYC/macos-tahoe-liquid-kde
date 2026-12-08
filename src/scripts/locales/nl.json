@@ -2010,5 +2010,10 @@
   "Turn on to open Search or Ask. Turn off to search inside Applications.": "Schakel dit in om Zoeken of vragen te openen. Schakel het uit om binnen Toepassingen te zoeken.",
   "Show Siri AI in the menu bar.": "Toon Siri AI in de menubalk.",
   "Siri AI": "Siri AI",
-  "In Plasma, run ~/.local/bin/mac-tahoe-oled-care restore, then retry": "Voer in Plasma ~/.local/bin/mac-tahoe-oled-care restore uit en probeer het daarna opnieuw"
+  "In Plasma, run ~/.local/bin/mac-tahoe-oled-care restore, then retry": "Voer in Plasma ~/.local/bin/mac-tahoe-oled-care restore uit en probeer het daarna opnieuw",
+  "%1 of %2": "%1 van %2",
+  "%1 (Paused)": "%1 (gepauzeerd)",
+  "%1 (Finished)": "%1 (voltooid)",
+  "%1 (Failed)": "%1 (mislukt)",
+  "%1/s": "%1/s"
 }
