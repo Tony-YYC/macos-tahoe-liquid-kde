@@ -2015,5 +2015,12 @@
   "%1 (Paused)": "%1 (Duraklatıldı)",
   "%1 (Finished)": "%1 (Tamamlandı)",
   "%1 (Failed)": "%1 (Başarısız)",
-  "%1/s": "%1/sn"
+  "%1/s": "%1/sn",
+  "%1 min": "%1 dk",
+  "%1 hr": "%1 sa",
+  "%1 hr %2 min": "%1 sa %2 dk",
+  "%1 until full": "Dolmasına %1",
+  "%1 remaining": "%1 kaldı",
+  "Not charging": "Şarj olmuyor",
+  "Not charging · %1": "Şarj olmuyor · %1"
 }

@@ -2015,5 +2015,12 @@
   "%1 (Paused)": "%1 (en pause)",
   "%1 (Finished)": "%1 (terminé)",
   "%1 (Failed)": "%1 (échec)",
-  "%1/s": "%1/s"
+  "%1/s": "%1/s",
+  "%1 min": "%1 min",
+  "%1 hr": "%1 h",
+  "%1 hr %2 min": "%1 h %2 min",
+  "%1 until full": "Pleine dans %1",
+  "%1 remaining": "Encore %1",
+  "Not charging": "Pas en charge",
+  "Not charging · %1": "Pas en charge · %1"
 }
